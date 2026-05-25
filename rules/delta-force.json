@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "ip_cidr": [
+        "216.27.173.0/24",
+        "43.157.0.0/16",
+        "43.157.227.0/24",
+        "apigateway.tencentcloudapi.com",
+        "ca.tmi.qq.com",
+        "delta.tmi",
+        "delta.tmi.qq.com",
+        "deltaforce",
+        "deltaforce.qq.com",
+        "eac_client64.dll.meta",
+        "match-svc.delta.tmi.qq.com",
+        "matchmaker.tmi.qq.com",
+        "playdeltaforce.com",
+        "tencentcloudapi.com",
+        "tmi.qq.com"
+      ]
+    }
+  ]
+}
